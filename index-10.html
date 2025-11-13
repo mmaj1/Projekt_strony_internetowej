@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JohnDoe Portfolio</title>
+    <link rel="stylesheet" href="style-10.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div class="container nav-container">
+        <a href="#" class="logo"><span>John</span>Doe</a>
+
+        <input type="checkbox" id="menu-toggle">
+        
+        <label for="menu-toggle" class="hamburger">
+            <i class="fas fa-bars"></i>
+        </label>
+
+        <nav class="mobile-nav">
+            <label for="menu-toggle" class="close-btn">
+                <i class="fas fa-times"></i>
+            </label>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="mobile-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-squarespace"></i></a>
+                <a href="#"><i class="fab fa-behance"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </nav>
+
+        <ul class="nav-links desktop-nav">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</header>
+
+<main>
+
+    <section id="home" class="hero">
+        <div class="hero-box container">
+            <div class="hero-text">
+                <h1>I'm Janek</h1>
+                <p>Freelance Web & Mobile UI/UX Designer</p>
+                <a href="#contact" class="btn">Hire Me</a>
+
+                <div class="socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Squarespace"><i class="fab fa-squarespace"></i></a>
+                    <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-img">
+                <div class="img-border"></div>
+                <img src="images/profile.jpg" alt="Profile photo">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+    <div class="container about-container">
+
+        <div class="about-img">
+            <div class="img-border"></div>
+            <img src="images/profile1.jpg" alt="About me photo">
+        </div>
+
+        <div class="about-text">
+            <h2>About</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati atque
+                incidunt eveniet nisi beatae aliquid illo magni ullam animi vero, eius cum
+                debitis hic doloribus assumenda ducimus? Ducimus, expedita, maiores velit
+                quo facilis qui hic voluptatum voluptas ea officiis maxime?
+            </p>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati atque
+                incidunt eveniet nisi beatae aliquid illo magni ullam animi vero, eius cum
+                debitis hic doloribus assumenda ducimus? Ducimus, expedita, maiores velit
+                quo facilis qui hic voluptatum voluptas ea officiis maxime?
+            </p>
+
+            <a href="#contact" class="btn about-btn">About Me</a>
+        </div>
+
+    </div>
+</section>
+<section id="services" class="services">
+    <div class="container">
+        <h2 class="section-title">Services</h2>
+
+        <div class="services-boxes">
+
+            <div class="service-card">
+                <i class="fas fa-code"></i>
+                <h3>Web Development</h3>
+                <p>Lorem ipsum dolor sit amet, amet consectetur adipisicing elit. Similique at repellendus eius omnis asperiores laborum reprehenderit quis pariatur quidem placeat.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-gem"></i>
+                <h3>Web Design</h3>
+                <p>Lorem ipsum dolor sit amet, amet consectetur adipisicing elit. Similique at repellendus eius omnis asperiores laborum reprehenderit quis pariatur quidem placeat.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-robot"></i>
+                <h3>App Design</h3>
+                <p>Lorem ipsum dolor sit amet, amet consectetur adipisicing elit. Similique at repellendus eius omnis asperiores laborum reprehenderit quis pariatur quidem placeat.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="latest-works">
+    <h1>Latest Works</h1>
+    <div class="line"></div>
+    <p>
+        A selection of my recent projects in web design, web development, and app creation. 
+        Each piece showcases my focus on clean design, smooth performance, and user-centered experiences. 
+        I’m always exploring new ideas and technologies — take a look at what I’ve been working on lately.
+    </p>
+
+    <div class="gallery">
+        <img src="images/phone.jpg" alt="Phone project">
+        <img src="images/laptop.jpg" alt="Laptop project">
+        <img src="images/pinkdesk.jpg" alt="Pink desk project">
+        <img src="images/biuro.jpg" alt="Office project">
+    </div>
+</section>
+
+
+    <section id="skills" class="skills">
+    <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-wrapper">
+            <div class="skills-box">
+                <h3>Front End</h3>
+
+                <div class="skill">
+                    <span>HTML/CSS</span>
+                    <div class="progress-bar"><div style="width: 50%"></div></div>
+                    <span class="percent">50%</span>
+                </div>
+
+                <div class="skill">
+                    <span>JavaScript</span>
+                    <div class="progress-bar"><div style="width: 70%"></div></div>
+                    <span class="percent">70%</span>
+                </div>
+
+                <div class="skill">
+                    <span>React</span>
+                    <div class="progress-bar"><div style="width: 80%"></div></div>
+                    <span class="percent">80%</span>
+                </div>
+            </div>
+
+            <div class="skills-box">
+                <h3>Back End</h3>
+
+                <div class="skill">
+                    <span>Node</span>
+                    <div class="progress-bar"><div style="width: 50%"></div></div>
+                    <span class="percent">50%</span>
+                </div>
+
+                <div class="skill">
+                    <span>PHP</span>
+                    <div class="progress-bar"><div style="width: 70%"></div></div>
+                    <span class="percent">70%</span>
+                </div>
+
+                <div class="skill">
+                    <span>Python</span>
+                    <div class="progress-bar"><div style="width: 80%"></div></div>
+                    <span class="percent">80%</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="timeline">
+    <h2 class="section-title">Timeline</h2>
+
+    <div class="timeline-container">
+
+        <div class="timeline-description">
+            <h3>2020</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia nihil voluptatibus exercitationem sapiente odit incidunt tempora facere aliquam. Adipisci, asperiores.</p>
+            <span class="point">1</span>
+        </div>
+
+        <div class="timeline-description">
+            <h3>2019</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia nihil voluptatibus exercitationem sapiente odit incidunt tempora facere aliquam. Adipisci, asperiores.</p>
+            <span class="point">2</span>
+        </div>
+
+        <div class="timeline-description">
+            <h3>2018</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia nihil voluptatibus exercitationem sapiente odit incidunt tempora facere aliquam. Adipisci, asperiores.</p>
+            <span class="point">3</span>
+        </div>
+
+        <div class="timeline-description">
+            <h3>2017</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia nihil voluptatibus exercitationem sapiente odit incidunt tempora facere aliquam. Adipisci, asperiores.</p>
+            <span class="point">4</span>
+        </div>
+
+        <div class="timeline-description">
+            <h3>2016</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia nihil voluptatibus exercitationem sapiente odit incidunt tempora facere aliquam. Adipisci, asperiores.</p>
+            <span class="point">5</span>
+        </div>
+
+        <div class="timeline-description">
+            <h3>2015</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia nihil voluptatibus exercitationem sapiente odit incidunt tempora facere aliquam. Adipisci, asperiores.</p>
+            <span class="point">6</span>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="blog" class="blog">
+    <div class="container">
+        <h2 class="section-title">Blog</h2>
+
+        <div class="blog-wrapper">
+
+            <div class="blog-card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="images/laptop.jpg" alt="Laptop">
+                        <h3>Article Title</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam sunt odit repellat provident, aperiam corporis!</p>
+                        <div class="blog-footer">
+                            <div class="author">
+                                <img src="images/profile.jpg" alt="Author">
+                            </div>
+                            <span class="read-time">7 MIN READ</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <a href="#" class="read-btn">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="images/phone.jpg" alt="Phone">
+                        <h3>Article Title</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam sunt odit repellat provident, aperiam corporis!</p>
+                        <div class="blog-footer">
+                            <div class="author">
+                                <img src="images/profile.jpg" alt="Author">
+                            </div>
+                            <span class="read-time">7 MIN READ</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <a href="#" class="read-btn">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="images/pinkdesk.jpg" alt="Pink Desk">
+                        <h3>Article Title</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam sunt odit repellat provident, aperiam corporis!</p>
+                        <div class="blog-footer">
+                            <div class="author">
+                                <img src="images/profile.jpg" alt="Author">
+                            </div>
+                            <span class="read-time">7 MIN READ</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <a href="#" class="read-btn">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="images/biuro.jpg" alt="Office">
+                        <h3>Article Title</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam sunt odit repellat provident, aperiam corporis!</p>
+                        <div class="blog-footer">
+                            <div class="author">
+                                <img src="images/profile.jpg" alt="Author">
+                            </div>
+                            <span class="read-time">7 MIN READ</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <a href="#" class="read-btn">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<footer class="footer">
+    <div class="footer-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-dribbble"></i></a>
+        <a href="#"><i class="fab fa-behance"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+
+    <p class="footer-copy">© 2025 by GR. All rights reserved.</p>
+</footer>
+
+</main>
+
+</body>
+</html>
